@@ -1,0 +1,18 @@
+resources:
+  - namespaces/app-dev.yaml
+  - namespaces/app-prod.yaml
+  - rbac/cicd-bot.yaml
+  - rbac/deployment-manager-role.yaml
+  - rbac/deployment-manager-binding.yaml
+  - rbac/node-reader-clusterrole.yaml
+  - rbac/node-reader-binding.yaml
+  - configmaps/custom-nginx-conf.yaml
+  - configmaps/custom-nginx-conf-prod.yaml
+  - deployments/frontend.yaml
+  - deployments/backend.yaml
+  - services/frontend.yaml
+  - services/backend.yaml
+  - network-policies/default-deny-all.yaml
+  - network-policies/allow-frontend-ingress.yaml
+  - network-policies/allow-frontend-to-backend.yaml
+  - network-policies/allow-dns-egress.yaml
